@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jehová Reina | Comunidad de Fe</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">
+            <img src="img/logo.png" alt="Logo Jehová Reina">
+        </a>
+        <div class="hamburger" id="hamburger">
+            &#9776;
+        </div>
+        <nav class="nav-links" id="nav-links">
+            <a href="index.html" class="active">Inicio</a>
+            <a href="soy-nuevo.html">Nuestra Comunidad</a>
+            <a href="mensajes.html">Mensajes</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-slider">
+                <div class="slide active" style="background-image: url('img/1.jpg')"></div>
+                <div class="slide" style="background-image: url('img/2.jpg')"></div>
+                <div class="slide" style="background-image: url('img/3.jpg')"></div>
+            </div>
+            <div class="hero-content-bottom">
+                <h1 class="hero-welcome"><span class="welcome-prefix">Bienvenido a</span> Jehová Reina</h1>
+                <p class="hero-subtitle">Una comunidad de fe unida por el amor, donde cada persona encuentra su propósito en la presencia de Dios.</p>
+                <a href="soy-nuevo.html" class="btn-primary">Conocé nuestra familia</a>
+            </div>
+        </section>
+
+        <section class="schedule reveal">
+            <h2 class="section-title">Nos encontramos</h2>
+            <div class="bento-grid">
+                <div class="bento-item wide">
+                    <span class="bento-label">Nuestros servicios</span>
+                    <div class="services-list">
+                        <div class="service-item">
+                            <h3>Miércoles</h3>
+                            <p>19:00 hs</p>
+                        </div>
+                        <div class="service-item">
+                            <h3>Domingos</h3>
+                            <p>18:00 hs</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bento-item">
+                    <span class="bento-label">Lugar</span>
+                    <h3>Dirección</h3>
+                    <p>📍 Thames 3385, San Justo</p>
+                </div>
+                <div class="bento-item map-item">
+                    <div class="map-container">
+                        <iframe src="https://maps.google.com/maps?q=Thames%203385,%20San%20Justo,%20Buenos%20Aires&t=&z=15&ie=UTF8&iwloc=&output=embed" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="last-message reveal">
+            <h2 class="section-title">Último Mensaje</h2>
+            <div class="premium-video-card">
+                <div class="video-container">
+                    <!-- Reemplazar el src por el link del video de YouTube -->
+                    <iframe src="https://www.youtube.com/embed/videoseries?list=UUexScXKydr5corziOKoFelw" allowfullscreen></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>Thames 3385, San Justo. La Matanza, Buenos Aires.</p>
+            <div class="social-links">
+                <a href="https://instagram.com/comunidadjr" target="_blank">Instagram</a>
+                <a href="https://facebook.com/ComunidadJR" target="_blank">Facebook</a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 Comunidad de Fe - Jehová Reina. Todos los derechos reservados.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
